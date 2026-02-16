@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zyan Premium</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: url("background.jpg") no-repeat center center fixed;
+background-size: cover;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #222;
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #ff4b2b;
+}
+
+.price {
+    margin: 5px 0;
+}
+
+.order-btn {
+    display: block;
+    margin: 30px auto;
+    padding: 15px 25px;
+    background: #25D366;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    width: 80%;
+    max-width: 300px;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<h1 style="font-weight:300;letter-spacing:2px;">
+Zyan Premium
+</h1>
+<p style="margin-top:-10px;color:gray;font-size:14px;">
+Premium Digital Subscription
+</p>
+<div style="
+background:#fff3cd;
+color:#856404;
+padding:15px;
+border-radius:12px;
+max-width:600px;
+margin:15px auto;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+text-align:left;
+font-size:14px;
+">
+
+<b>📢 IMPORTANT NOTICE</b><br><br>
+
+• Harap tanyakan stok terlebih dahulu sebelum melakukan pembayaran.<br>
+• Harga dapat berubah sewaktu-waktu tanpa pemberitahuan.<br>
+• Pastikan konfirmasi ulang harga terbaru ke admin.<br>
+• Dengan membeli berarti setuju dengan ketentuan yang berlaku.
+
+</div>
+<input type="text" id="searchInput" placeholder="Cari produk..." 
+onkeyup="searchProduct()" 
+style="padding:12px;width:90%;max-width:400px;
+border-radius:10px;border:1px solid #ccc;
+margin:20px 0;font-size:16px;">
+
+<div class="card">
+<h3>NETFLIX PREMIUM</h3>
+<p class="price">1P1U 7 Hari - 13K</p>
+<p class="price">1P1U 1 Bulan - 20K</p>
+<p class="price">1P2U 1 Bulan - 15K</p>
+<p class="price">Semi Private 1 Bulan - 25K</p>
+<p class="price">Semi Private 2 Bulan - 45K</p>
+</div>
+
+<div class="card">
+<h3>CAPCUT (Full Garansi)</h3>
+<p class="price">3 Bulan - 12K</p>
+<p class="price">35 Hari - 4K</p>
+<p class="price">7 Hari - 1K</p>
+</div>
+
+<div class="card">
+<h3>VIDIO MOBILE (Platinum)</h3>
+<p class="price">Sharing 2 User 1 Bulan - 20K</p>
+<p class="price">Private 1 Bulan - 29K</p>
+</div>
+
+<div class="card">
+<h3>VIDIO TV (Platinum)</h3>
+<p class="price">1 Tahun 5K (Garansi 6 Bulan)</p>
+<p class="price">1 Tahun 3K (No Garansi)</p>
+</div>
+
+<div class="card">
+<h3>YOUTUBE PREMIUM</h3>
+<p class="price">Famhead 1 Bulan - 5K / 7K</p>
+<p class="price">Famplan 1 Bulan - 4.5K</p>
+<p class="price">Indplan 1 Bulan - 9K</p>
+<p class="price">Indplan 3 Bulan - 20K</p>
+<p class="price">Mixplan 3-5 Bulan - 19K - 44K</p>
+</div>
+
+<div class="card">
+<h3>CANVA PRO</h3>
+<p class="price">7 Hari - 1K</p>
+<p class="price">1 Bulan - 2K</p>
+<p class="price">3 Bulan - 4K</p>
+<p class="price">6 Bulan - 5K</p>
+<p class="price">1 Tahun - 6K</p>
+<p class="price">Lifetime Edu - 8K</p>
+</div>
+
+<div class="card">
+<h3>AM 1 Tahun</h3>
+<p class="price">Private - 3K</p>
+<p class="price">Sharing - 1.5K</p>
+</div>
+
+<div class="card">
+<h3>WINK PRO</h3>
+<p class="price">7 Hari - 1K (Akun Buyer)</p>
+<p class="price">7 Hari - 2K (Akun Seller)</p>
+</div>
+
+<div class="card">
+<h3>VIU PREMIUM PRIVATE ANTI LIMIT</h3>
+<p class="price">1 Tahun - 3K (Full Garansi)</p>
+<p class="price">Lifetime - 5K (Garansi 6 Bulan)</p>
+</div>
+
+<div class="card">
+<h3>WATTPAD PREMIUM</h3>
+<p class="price">1 Bulan - 8K</p>
+<p class="price">1 Tahun - 19K</p>
+</div>
+
+<div class="card">
+<h3>SPOTIFY PREMIUM (Akun Seller)</h3>
+<p class="price">1 Bulan Individual - 18K</p>
+<p class="price">3 Bulan Individual - 29K</p>
+<p class="price">1 Bulan Individual Full Garansi - 25K</p>
+<p class="price">Garansi 24 Jam</p>
+</div>
+
+<div class="card">
+<h3>LOKLOK VIP</h3>
+<p class="price">Basic 1 Bulan - 17K</p>
+<p class="price">Basic 3 Bulan - 31K</p>
+<p class="price">Basic 6 Bulan - 50K</p>
+<p class="price">Standard 1 Bulan - 21.5K</p>
+<p class="price">Standard 2 Bulan - 35K</p>
+<p class="price">Standard 3 Bulan - 63K</p>
+</div>
+
+<div class="card">
+<h3>HBO MAX</h3>
+<p class="price">Standard Sharing - 11K</p>
+<p class="price">Standard Private - 21K</p>
+<p class="price">Ultimate Sharing - 20K</p>
+<p class="price">Ultimate Private - 35K</p>
+</div>
+
+<div class="card">
+<h3>PRIME VIDEO PREMIUM</h3>
+<p class="price">Sharing 1 Bulan - 9K</p>
+<p class="price">Private 1 Bulan - 12K</p>
+</div>
+
+<div class="card">
+<h3>DISNEY PREMIUM</h3>
+<p class="price">1 Bulan - 15K (Promo)</p>
+<p class="price">3 Bulan - 35K</p>
+<p class="price">6 Bulan - 60K</p>
+<p class="price">1 Tahun - 117K</p>
+<p class="price">Sharing 8 User</p>
+<p class="price">Garansi 30 Hari</p>
+</div>
+
+<div class="card">
+<h3>FIZZO NOVEL PRO</h3>
+<p class="price">1 Bulan - 12K</p>
+</div>
+
+<div class="card">
+<h3>CHATGPT+</h3>
+<p class="price">Private 1 Bulan - 11K (No Garansi)</p>
+<p class="price">Private 1 Bulan - 20K (Full Garansi)</p>
+<p class="price">Head 1 Bulan - 25K</p>
+<p class="price">Garansi 30 Hari</p>
+</div>
+
+<div class="card">
+<h3>APPLE MUSIC</h3>
+<p class="price">Head 1 Bulan - 30K</p>
+<p class="price">Famplan 1 Bulan - 15K</p>
+<p class="price">Garansi 30 Hari</p>
+</div>
+
+<div class="card">
+<h3>IQIYI PREMIUM</h3>
+<p class="price"><b>Sharing Standard</b></p>
+<p class="price">1 Bulan - 8K</p>
+<p class="price">1 Tahun - 17K (Garansi 6 Bulan)</p>
+
+<p class="price"><b>Sharing Premium</b></p>
+<p class="price">1 Bulan - 10K</p>
+<p class="price">1 Tahun - 18.5K (Garansi 6 Bulan)</p>
+
+<p class="price"><b>Private Standard</b></p>
+<p class="price">1 Bulan - 34K</p>
+
+<p class="price"><b>Private Premium</b></p>
+<p class="price">1 Bulan - 39K</p>
+
+<p class="price">Note:</p>
+<p class="price">- Akun Seller Only</p>
+<p class="price">- Premium Limit 4 Screen</p>
+<p class="price">- Standard Limit 2 Screen</p>
+</div>
+
+<div class="card">
+<h3>BSTATION PREMIUM</h3>
+<p class="price"><b>Sharing</b></p>
+<p class="price">1 Bulan - 9K</p>
+<p class="price">3 Bulan - 11K</p>
+<p class="price">1 Tahun - 15K</p>
+
+<p class="price"><b>Private</b></p>
+<p class="price">1 Bulan - 40K</p>
+<p class="price">2 Bulan - 70K</p>
+
+<p class="price">Benefit:</p>
+<p class="price">- Streaming Bebas Iklan</p>
+<p class="price">- Bisa Download & Offline</p>
+<p class="price">- Update Episode Cepat</p>
+</div>
+
+
+
+<a href="https://wa.me/62089526369178?text=Halo%20kak,%20saya%20mau%20order%20APK%20premium" target="_blank" class="order-btn">
+Order Sekarang via WhatsApp
+</a>
+
+<footer>
+© 2026 Premium Store by Sparky
+</footer>
+<script>
+function searchProduct() {
+    let input = document.getElementById("searchInput");
+    let filter = input.value.toLowerCase();
+    let cards = document.getElementsByClassName("card");
+
+    for (let i = 0; i < cards.length; i++) {
+        let text = cards[i].innerText.toLowerCase();
+        if (text.includes(filter)) {
+            cards[i].style.display = "";
+        } else {
+            cards[i].style.display = "none";
+        }
+    }
+}
+</script>
+</body>
+</html>
